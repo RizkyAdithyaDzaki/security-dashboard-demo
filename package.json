@@ -1,0 +1,9 @@
+{
+  "name": "security-dashboard-demo",
+  "version": "1.0.0",
+  "description": "Simple web app for Cloudflare security visualization",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "python -m http.server 3000"
+  }
+}

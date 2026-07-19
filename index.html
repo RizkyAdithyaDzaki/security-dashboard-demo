@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Dashboard - Cloudflare Protected</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🛡️ Security Dashboard</h1>
+            <p class="subtitle">Protected by Cloudflare | Visualized by Grafana</p>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Cloud Security Monitoring System</h2>
+            <p>Real-time visualization of security events from Cloudflare WAF & Analytics</p>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Requests</h3>
+                <p class="stat-number" id="totalRequests">—</p>
+            </div>
+            <div class="stat-card warning">
+                <h3>Blocked Requests</h3>
+                <p class="stat-number" id="blockedRequests">—</p>
+            </div>
+            <div class="stat-card success">
+                <h3>Server Status</h3>
+                <p class="stat-number" id="serverStatus">✓ Online</p>
+            </div>
+            <div class="stat-card info">
+                <h3>Protected By</h3>
+                <p class="stat-number">Cloudflare</p>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h3>🔍 Test Features</h3>
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="generateTraffic()">Generate Dummy Traffic</button>
+                <button class="btn btn-warning" onclick="simulateSuspicious()">Simulate Suspicious Request</button>
+                <button class="btn btn-info" onclick="checkStatus()">Check System Status</button>
+            </div>
+            <div id="output" class="output"></div>
+        </section>
+
+        <section class="info-section">
+            <h3>📊 Dashboard Metrics</h3>
+            <div class="info-box">
+                <p><strong>Zone ID:</strong> <code id="zoneInfo">Configure in Cloudflare Dashboard</code></p>
+                <p><strong>Dashboard URL:</strong> <code>Will be synced to Grafana after setup</code></p>
+                <p><strong>Real-time Data Source:</strong> Cloudflare GraphQL Analytics API</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Aplikasi Testing untuk Project Keamanan Informasi | Deadline: 22 Juli 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
